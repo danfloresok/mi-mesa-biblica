@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mi Mesa Bíblica</title>
+<meta name="description" content="El Plan Bíblico de 30 Días de El Recetario de la Biblia en tu celular.">
+<meta name="theme-color" content="#5a3a1e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Mi Mesa">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#/hoy"><img src="img/icon-192.png" alt="" width="34" height="34"><span>Mi Mesa Bíblica</span></a>
+  <div class="top-acc">
+    <a class="top-btn" id="btn-instalar" href="#/instalar" hidden>Instalar</a>
+    <a class="top-ico" href="#/ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3h-4l-.4 2.9a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1L11 21h4l.4-2.9c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5A3.5 3.5 0 1 1 13 8.5a3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></a>
+  </div>
+</header>
+<div id="aviso-inapp" hidden></div>
+<main id="v" tabindex="-1"><p class="cargando">Cargando tu mesa…</p></main>
+<nav class="tabs" aria-label="Secciones">
+  <a href="#/hoy" data-tab="hoy"><svg viewBox="0 0 24 24"><path d="M12 3v2M5.6 5.6l1.4 1.4M3 12h2m14 0h2M17 7l1.4-1.4M7 16a5 5 0 1 1 10 0z M3 19h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Hoy</span></a>
+  <a href="#/seguimiento" data-tab="seguimiento"><svg viewBox="0 0 24 24"><path d="M3 20h18M5 16l4-5 4 3 6-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Seguimiento</span></a>
+  <a href="#/recetas" data-tab="recetas"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z M12 6v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span>Recetas</span></a>
+  <a href="#/super" data-tab="super"><svg viewBox="0 0 24 24"><path d="M3 4h2l2.4 11h11l2-8H6.2 M9 20a1 1 0 1 0 0-.1M18 20a1 1 0 1 0 0-.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Súper</span></a>
+  <a href="#/limpio" data-tab="limpio"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span>¿Limpio?</span></a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<div id="cocina" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
